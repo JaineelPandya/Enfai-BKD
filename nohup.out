@@ -1,0 +1,1 @@
+/mnt/appln/softwares/conda/miniconda/envs/enf_env/bin/python: Error while finding module specification for 'app.main' (ModuleNotFoundError: No module named 'app')

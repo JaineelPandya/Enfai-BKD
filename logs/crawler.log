@@ -1,0 +1,557 @@
+2026-12-02 16:46:29,399 | INFO | [Elasticsearch] Index='enf_nse_circulars,custom_orders' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='2025-01-01' | ToDate='N/A'
+2026-12-02 16:46:29,400 | INFO | [Elasticsearch] Index='enf_nse_circulars,custom_orders' | TotalHits=0 | Retrieved=0 results
+2026-12-02 16:46:29,400 | INFO | [Elasticsearch] Index='enf_nse_circulars' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-02 16:46:29,400 | INFO | [Elasticsearch] Index='enf_nse_circulars' | TotalHits=0 | Retrieved=0 results
+2026-12-02 16:46:29,401 | INFO | Extracting identifier from query
+2026-12-02 16:46:29,401 | INFO | Detected SAT appeal number
+2026-12-02 16:46:29,402 | INFO | [Elasticsearch] Exact lookup | Index='custom_orders' | Field='circular_no' | Identifier='SEBI-0021/2026' | Size=10
+2026-12-02 16:46:29,402 | INFO | [Elasticsearch] Exact lookup | Index='custom_orders' | Identifier='SEBI-0021/2026' | TotalHits=0 | Retrieved=0 results
+2026-12-02 16:46:29,403 | INFO | Search Query : Manjulaben Maheshchandra Chunilal Shah
+2026-12-02 16:46:29,403 | INFO | Extracting identifier from query
+2026-12-02 16:46:29,403 | INFO | No identifier detected, using hybrid search
+2026-12-02 16:46:29,404 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-02 16:46:29,412 | WARNING | Failed to generate inspection vector: test without inspection model
+2026-12-02 16:46:29,413 | INFO | Embedding Time : 0.0 sec
+2026-12-02 16:46:29,413 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-02 16:46:29,413 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-02 16:46:29,414 | INFO | Semantic Search Time : 0.0 sec
+2026-12-02 16:46:29,414 | INFO | Semantic Results Found : 20
+2026-12-02 16:46:29,414 | INFO | [Elasticsearch] Authority-based index filter: custom_orders
+2026-12-02 16:46:29,415 | INFO | Elastic Search Time : 0.0 sec
+2026-12-02 16:46:29,415 | INFO | Keyword Results Found : 1
+2026-12-02 16:46:29,415 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-02 16:46:29,416 | INFO | Reranking completed in 0.00 sec
+2026-12-02 16:46:29,416 | INFO | [Identifier Router] Search complete | TotalResults=20 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-02 16:46:29,417 | INFO | Search Query : SEBI - 0021/2026
+2026-12-02 16:46:29,417 | INFO | Extracting identifier from query
+2026-12-02 16:46:29,417 | INFO | Detected SAT appeal number
+2026-12-02 16:46:29,418 | INFO | [Identifier Router] Type=SAT_APPEAL | Raw='SEBI - 0021/2026' | Normalized='SEBI-0021/2026' | Index=custom_orders | Field=circular_no
+2026-12-02 16:46:29,418 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-02 16:46:29,418 | WARNING | Failed to generate inspection vector: test without inspection model
+2026-12-02 16:46:29,418 | INFO | Embedding Time : 0.0 sec
+2026-12-02 16:46:29,419 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-02 16:46:29,419 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-02 16:46:29,419 | INFO | Semantic Search Time : 0.0 sec
+2026-12-02 16:46:29,420 | INFO | Semantic Results Found : 20
+2026-12-02 16:46:29,420 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-02 16:46:29,420 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-02 16:46:29,421 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-02 16:46:29,421 | INFO | [Identifier Router] Merging exact match | Title='Tribunal order' | Authority='SAT' | Authorities=['SAT']
+2026-12-02 16:46:29,421 | INFO | [Identifier Router] Merging exact match | Title='Tribunal order' | Authority 'SAT' in ['SAT'], including
+2026-12-02 16:46:29,422 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-02 16:46:29,422 | INFO | Reranking completed in 0.00 sec
+2026-12-02 16:46:29,422 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-02 16:46:29,423 | INFO | [Identifier Router] Search complete | TotalResults=20 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-02 16:46:29,423 | INFO | Search Query : Manjulaben Maheshchandra Chunilal Shah
+2026-12-02 16:46:29,423 | INFO | Extracting identifier from query
+2026-12-02 16:46:29,424 | INFO | No identifier detected, using hybrid search
+2026-12-02 16:46:29,424 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-02 16:46:29,424 | WARNING | Circular embedding failed, continuing with keyword search: test without embedder
+2026-12-02 16:46:29,425 | WARNING | Failed to generate inspection vector: test without inspection model
+2026-12-02 16:46:29,425 | INFO | Embedding Time : 0.0 sec
+2026-12-02 16:46:29,425 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-02 16:46:29,426 | INFO | Semantic Search Time : 0.0 sec
+2026-12-02 16:46:29,426 | INFO | Semantic Results Found : 0
+2026-12-02 16:46:29,426 | INFO | [Elasticsearch] Authority-based index filter: custom_orders
+2026-12-02 16:46:29,427 | INFO | Elastic Search Time : 0.0 sec
+2026-12-02 16:46:29,427 | INFO | Keyword Results Found : 1
+2026-12-02 16:46:29,427 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-02 16:46:29,427 | INFO | Reranking completed in 0.00 sec
+2026-12-02 16:46:29,428 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.0sec
+2026-12-02 16:56:02,834 | INFO | Search Query : Manjulaben Maheshchandra Chunilal Shah
+2026-12-02 16:56:02,835 | INFO | Extracting identifier from query
+2026-12-02 16:56:02,835 | INFO | No identifier detected, using hybrid search
+2026-12-02 16:56:02,835 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-02 16:56:04,941 | INFO | Embedding Time : 2.1 sec
+2026-12-02 16:56:04,942 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-02 16:56:04,944 | INFO | [Qdrant] Filter applied to collection 'sat_orders'
+2026-12-02 16:56:04,949 | WARNING | Qdrant sat_orders error: [Errno 61] Connection refused
+2026-12-02 16:56:04,949 | INFO | Semantic Search Time : 0.01 sec
+2026-12-02 16:56:04,949 | INFO | Semantic Results Found : 0
+2026-12-02 16:56:04,949 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-02 16:56:04,949 | INFO | [Elasticsearch] Index='sat_order' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=100 | FromDate='N/A' | ToDate='N/A'
+2026-12-02 16:56:14,954 | ERROR | Elastic Search Error : Connection timed out
+2026-12-02 16:56:14,954 | INFO | [Identifier Router] Hybrid search completed in 10.01 sec
+2026-12-02 16:56:24,969 | ERROR | Search Audit Error : DPY-6005: cannot connect to database (CONNECTION_ID=86BhYvU3lt6rBkYCrENv/w==).
+timed out
+2026-12-02 16:56:24,970 | INFO | [Identifier Router] Search complete | TotalResults=0 | ExactMatches=0 | ExecutionTime=22.14sec
+2026-12-02 16:57:58,918 | INFO | Search Query : Manjulaben Maheshchandra Chunilal Shah
+2026-12-02 16:57:58,919 | INFO | Extracting identifier from query
+2026-12-02 16:57:58,919 | INFO | No identifier detected, using hybrid search
+2026-12-02 16:57:58,919 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-02 16:57:58,928 | WARNING | Failed to generate inspection vector: 'NoneType' object has no attribute 'encode'
+2026-12-02 16:57:58,928 | INFO | Embedding Time : 0.0 sec
+2026-12-02 16:57:58,928 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-02 16:57:58,929 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-02 16:57:58,929 | INFO | Semantic Search Time : 0.0 sec
+2026-12-02 16:57:58,929 | INFO | Semantic Results Found : 2
+2026-12-02 16:57:58,930 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-02 16:57:58,930 | INFO | Elastic Search Time : 0.0 sec
+2026-12-02 16:57:58,930 | INFO | Keyword Results Found : 1
+2026-12-02 16:57:58,931 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-02 16:57:58,931 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-02 16:57:58,931 | INFO | Search Query : What kind of evidence was accepted?
+2026-12-02 16:57:58,932 | INFO | Extracting identifier from query
+2026-12-02 16:57:58,932 | INFO | No identifier detected, using hybrid search
+2026-12-02 16:57:58,932 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-02 16:57:58,933 | WARNING | Failed to generate inspection vector: 'NoneType' object has no attribute 'encode'
+2026-12-02 16:57:58,933 | INFO | Embedding Time : 0.0 sec
+2026-12-02 16:57:58,933 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-02 16:57:58,934 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-02 16:57:58,934 | INFO | Semantic Search Time : 0.0 sec
+2026-12-02 16:57:58,934 | INFO | Semantic Results Found : 2
+2026-12-02 16:57:58,935 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-02 16:57:58,935 | INFO | Elastic Search Time : 0.0 sec
+2026-12-02 16:57:58,935 | INFO | Keyword Results Found : 0
+2026-12-02 16:57:58,936 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-02 16:57:58,936 | INFO | [Identifier Router] Search complete | TotalResults=2 | ExactMatches=0 | ExecutionTime=0.0sec
+2026-12-02 17:00:50,410 | INFO | [Elasticsearch] Index='sat_order' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-02 17:00:50,411 | INFO | [Elasticsearch] Index='sat_order' | TotalHits=0 | Retrieved=0 results
+2026-12-02 17:00:50,411 | INFO | [Elasticsearch] Index='enf_nse_circulars' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-02 17:00:50,413 | INFO | [Elasticsearch] Index='enf_nse_circulars' | TotalHits=0 | Retrieved=0 results
+2026-12-02 17:18:10,984 | INFO | [SAT Entity Search] Query='Manjulaben Maheshchandra Chunilal Shah' | Results=0
+2026-12-02 17:19:53,701 | INFO | [SAT Entity Search] Query='Manjulaben Maheshchandra Chunilal Shah' | Results=0
+2026-12-02 17:19:53,701 | INFO | [Elasticsearch] Index='sat_order' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='2026-01-01' | ToDate='N/A'
+2026-12-02 17:19:53,702 | INFO | [Elasticsearch] Index='sat_order' | TotalHits=0 | Retrieved=0 results
+2026-12-02 17:19:53,702 | INFO | [Elasticsearch] Index='enf_nse_circulars' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-02 17:19:53,703 | INFO | [Elasticsearch] Index='enf_nse_circulars' | TotalHits=0 | Retrieved=0 results
+2026-12-02 17:19:53,703 | ERROR | SAT named entity search failed: mock Elasticsearch error
+Traceback (most recent call last):
+  File "/Users/jaineel/Downloads/Enfai-BKD/services/infra/elasticsearch_service.py", line 939, in search_named_entities_sat
+    response = self.es.search(
+        index=settings.elasticsearch_index_sat,
+    ...<6 lines>...
+        }
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/mock.py", line 1176, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/mock.py", line 1180, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/mock.py", line 1241, in _execute_mock_call
+    raise effect
+RuntimeError: mock Elasticsearch error
+2026-12-03 12:41:54,444 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,444 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,445 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,445 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,445 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,445 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,446 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,447 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,448 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,448 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,449 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,450 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,450 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,451 | INFO | No identifier detected, using hybrid search
+2026-12-03 12:41:54,451 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,456 | INFO | Detected SAT appeal number
+2026-12-03 12:41:54,457 | INFO | [Elasticsearch] Exact lookup | Index='nse_custom' | Field='circular_no' | Identifier='CML27257' | Size=10
+2026-12-03 12:41:54,458 | INFO | [Elasticsearch] Exact lookup | Index='nse_custom' | Identifier='CML27257' | TotalHits=0 | Retrieved=0 results
+2026-12-03 12:41:54,458 | INFO | [Elasticsearch] Exact lookup | Index='nse_custom' | Field='circular_no' | Identifier='NSE/CML/27257' | Size=10
+2026-12-03 12:41:54,458 | INFO | [Elasticsearch] Exact lookup | Index='nse_custom' | Identifier='NSE/CML/27257' | TotalHits=0 | Retrieved=0 results
+2026-12-03 12:41:54,459 | INFO | [Elasticsearch] Index='nse_custom' | Query='Suspension of trading on account of interval scheme' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 12:41:54,459 | INFO | [Elasticsearch] Index='nse_custom' | TotalHits=0 | Retrieved=0 results
+2026-12-03 12:41:54,460 | INFO | [Elasticsearch] Index='nse_custom' | Query='Kotak Mahindra Asset Management Company Limited' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 12:41:54,460 | INFO | [Elasticsearch] Index='nse_custom' | TotalHits=0 | Retrieved=0 results
+2026-12-03 12:41:54,461 | INFO | [Elasticsearch] Index='nse_custom,sat_order,bse_circulars' | Query='Kotak Mahindra Asset Management Company Limited' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 12:41:54,461 | INFO | [Elasticsearch] Index='nse_custom,sat_order,bse_circulars' | TotalHits=0 | Retrieved=0 results
+2026-12-03 12:41:54,461 | INFO | [Elasticsearch] Index='bse_circulars' | Query='Kotak Mahindra Asset Management Company Limited' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 12:41:54,462 | INFO | [Elasticsearch] Index='bse_circulars' | TotalHits=0 | Retrieved=0 results
+2026-12-03 12:41:54,463 | INFO | Search Query : Suspension of trading on account of interval scheme
+2026-12-03 12:41:54,463 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,463 | INFO | No identifier detected, using hybrid search
+2026-12-03 12:41:54,464 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 12:41:54,472 | INFO | Embedding Time : 0.0 sec
+2026-12-03 12:41:54,473 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 12:41:54,474 | INFO | [Qdrant] NSE search completed with authority filter
+2026-12-03 12:41:54,474 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 12:41:54,475 | INFO | Semantic Results Found : 20
+2026-12-03 12:41:54,475 | INFO | [Elasticsearch] Authority-based index filter: nse_custom
+2026-12-03 12:41:54,476 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 12:41:54,476 | INFO | Keyword Results Found : 1
+2026-12-03 12:41:54,476 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 12:41:54,477 | INFO | Reranking completed in 0.00 sec
+2026-12-03 12:41:54,477 | INFO | [Identifier Router] Search complete | TotalResults=20 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-03 12:41:54,478 | INFO | Search Query : Kotak Mahindra Asset Management Company Limited
+2026-12-03 12:41:54,479 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,480 | INFO | No identifier detected, using hybrid search
+2026-12-03 12:41:54,482 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 12:41:54,482 | INFO | Embedding Time : 0.0 sec
+2026-12-03 12:41:54,482 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 12:41:54,483 | INFO | [Qdrant] NSE search completed with authority filter
+2026-12-03 12:41:54,484 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 12:41:54,484 | INFO | Semantic Results Found : 20
+2026-12-03 12:41:54,484 | INFO | [Elasticsearch] Authority-based index filter: nse_custom
+2026-12-03 12:41:54,485 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 12:41:54,485 | INFO | Keyword Results Found : 1
+2026-12-03 12:41:54,486 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 12:41:54,486 | INFO | Reranking completed in 0.00 sec
+2026-12-03 12:41:54,487 | INFO | [Identifier Router] Search complete | TotalResults=20 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-03 12:41:54,488 | INFO | Search Query : NSE/CML/27257
+2026-12-03 12:41:54,488 | INFO | Extracting identifier from query
+2026-12-03 12:41:54,489 | INFO | Detected NSE identifier
+2026-12-03 12:41:54,489 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE/CML/27257' | Normalized='NSE/CML/27257' | Index=nse_custom | Field=circular_no
+2026-12-03 12:41:54,492 | INFO | [Identifier Router] Exact lookup returned 2 result(s)
+2026-12-03 12:41:54,496 | INFO | Embedding Time : 0.0 sec
+2026-12-03 12:41:54,499 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 12:41:54,501 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 12:41:54,502 | INFO | Semantic Results Found : 0
+2026-12-03 12:41:54,504 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 12:41:54,506 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 12:41:54,506 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 12:41:54,507 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading on account of interval scheme - ICICI Prudential Asset Management Company Limited & Kotak Mahindra Asset Management Company Limited' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 12:41:54,508 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading on account of interval scheme - ICICI Prudential Asset Management Company Limited & Kotak Mahindra Asset Management Company Limited' | Authority 'NSE' in ['NSE'], including
+2026-12-03 12:41:54,509 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 12:41:54,509 | INFO | Reranking completed in 0.00 sec
+2026-12-03 12:41:54,510 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 12:41:54,510 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.02sec
+2026-12-03 12:43:40,541 | INFO | Search Query : NSE/CML/27257
+2026-12-03 12:43:40,543 | INFO | Extracting identifier from query
+2026-12-03 12:43:40,543 | INFO | Detected NSE identifier
+2026-12-03 12:43:40,543 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE/CML/27257' | Normalized='NSE/CML/27257' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 12:43:40,543 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27257' | Size=10
+2026-12-03 12:43:50,548 | ERROR | [Elasticsearch] Exact lookup error | Index='enf_nse_circulars' | Identifier='NSE/CML/27257' | Error=Connection timed out
+2026-12-03 12:43:50,549 | INFO | [Identifier Router] Exact lookup returned 0 result(s)
+2026-12-03 12:43:50,549 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 12:43:50,577 | INFO | Extracted circular_no: NSE/CML/27257, normalized: NSE/CML/27257
+2026-12-03 12:43:50,995 | INFO | Embedding Time : 0.42 sec
+2026-12-03 12:43:50,996 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 12:43:50,997 | INFO | [Qdrant] Filter applied to collection 'nse_circulars'
+2026-12-03 12:43:51,004 | WARNING | Qdrant nse_circulars error: [Errno 61] Connection refused
+2026-12-03 12:43:51,004 | INFO | Semantic Search Time : 0.01 sec
+2026-12-03 12:43:51,004 | INFO | Semantic Results Found : 0
+2026-12-03 12:43:51,004 | INFO | [Elasticsearch] Authority-based index filter: enf_nse_circulars
+2026-12-03 12:43:51,004 | INFO | [Elasticsearch] Index='enf_nse_circulars' | Query='NSE/CML/27257' | CircularNo='N/A' | Size=100 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 12:44:01,010 | ERROR | Elastic Search Error : Connection timed out
+2026-12-03 12:44:01,012 | INFO | [Identifier Router] Hybrid search completed in 10.01 sec
+2026-12-03 12:44:11,021 | ERROR | Search Audit Error : DPY-6005: cannot connect to database (CONNECTION_ID=dfJBdx+dXYXs1nsPKydyTg==).
+timed out
+2026-12-03 12:44:11,022 | INFO | [Identifier Router] Search complete | TotalResults=0 | ExactMatches=0 | ExecutionTime=30.48sec
+2026-12-03 13:03:46,170 | INFO | [Elasticsearch] Index='sat_order' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 13:03:46,171 | INFO | [Elasticsearch] Index='sat_order' | TotalHits=0 | Retrieved=0 results
+2026-12-03 13:03:46,171 | INFO | [Elasticsearch] Index='enf_nse_circulars,sat_order' | Query='Manjulaben Maheshchandra Chunilal Shah' | CircularNo='N/A' | Size=20 | FromDate='N/A' | ToDate='N/A'
+2026-12-03 13:03:46,172 | INFO | [Elasticsearch] Index='enf_nse_circulars,sat_order' | TotalHits=0 | Retrieved=0 results
+2026-12-03 13:03:46,172 | INFO | Extracting identifier from query
+2026-12-03 13:03:46,173 | INFO | Detected SAT appeal number
+2026-12-03 13:03:46,173 | INFO | [Elasticsearch] Exact lookup | Index='sat_order' | Field='circular_no' | Identifier='SEBI-0021/2026' | Size=10
+2026-12-03 13:03:46,174 | INFO | [Elasticsearch] Exact lookup | Index='sat_order' | Identifier='SEBI-0021/2026' | TotalHits=0 | Retrieved=0 results
+2026-12-03 13:03:46,174 | INFO | Search Query : Manjulaben Maheshchandra Chunilal Shah
+2026-12-03 13:03:46,175 | INFO | Extracting identifier from query
+2026-12-03 13:03:46,175 | INFO | No identifier detected, using hybrid search
+2026-12-03 13:03:46,176 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 13:03:46,184 | INFO | Embedding Time : 0.0 sec
+2026-12-03 13:03:46,185 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 13:03:46,185 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 13:03:46,186 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 13:03:46,187 | INFO | Semantic Results Found : 1
+2026-12-03 13:03:46,187 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-03 13:03:46,188 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 13:03:46,188 | INFO | Keyword Results Found : 1
+2026-12-03 13:03:46,188 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 13:03:46,189 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-03 13:03:46,189 | INFO | Search Query : SEBI - 0021/2026
+2026-12-03 13:03:46,190 | INFO | Extracting identifier from query
+2026-12-03 13:03:46,190 | INFO | Detected SAT appeal number
+2026-12-03 13:03:46,191 | INFO | [Identifier Router] Type=SAT_APPEAL | Raw='SEBI - 0021/2026' | Normalized='SEBI-0021/2026' | Index=sat_order | Field=circular_no
+2026-12-03 13:03:46,191 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 13:03:46,192 | INFO | Embedding Time : 0.0 sec
+2026-12-03 13:03:46,192 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 13:03:46,193 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 13:03:46,193 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 13:03:46,194 | INFO | Semantic Results Found : 1
+2026-12-03 13:03:46,194 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 13:03:46,195 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 13:03:46,195 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 13:03:46,196 | INFO | [Identifier Router] Merging exact match | Title='Expected order' | Authority='SAT' | Authorities=['SAT']
+2026-12-03 13:03:46,196 | INFO | [Identifier Router] Merging exact match | Title='Expected order' | Authority 'SAT' in ['SAT'], including
+2026-12-03 13:03:46,197 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 13:03:46,198 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 13:03:46,199 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 14:33:31,036 | INFO | Extracting identifier from query
+2026-12-03 14:33:31,037 | INFO | Detected NSE identifier
+2026-12-03 14:33:31,038 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='CML27577' | Size=10
+2026-12-03 14:33:31,038 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='CML27577' | TotalHits=6 | Retrieved=3 results
+2026-12-03 14:33:31,039 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=0 | Score=1.0000 | Title='NSE circular 0' | Identifier='cml27577'
+2026-12-03 14:33:31,040 | INFO | [Elasticsearch] Exact lookup | Rank=2 | ID=1 | Score=1.0000 | Title='NSE circular 1' | Identifier='NSE / CML / 27577'
+2026-12-03 14:33:31,040 | INFO | [Elasticsearch] Exact lookup | Rank=3 | ID=2 | Score=1.0000 | Title='NSE circular 2' | Identifier='N/A'
+2026-12-03 14:33:31,041 | INFO | Extracting identifier from query
+2026-12-03 14:33:31,041 | INFO | Detected NSE identifier
+2026-12-03 14:33:31,042 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27577' | Size=10
+2026-12-03 14:33:31,042 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27577' | TotalHits=6 | Retrieved=3 results
+2026-12-03 14:33:31,043 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=0 | Score=1.0000 | Title='NSE circular 0' | Identifier='cml27577'
+2026-12-03 14:33:31,043 | INFO | [Elasticsearch] Exact lookup | Rank=2 | ID=1 | Score=1.0000 | Title='NSE circular 1' | Identifier='NSE / CML / 27577'
+2026-12-03 14:33:31,043 | INFO | [Elasticsearch] Exact lookup | Rank=3 | ID=2 | Score=1.0000 | Title='NSE circular 2' | Identifier='N/A'
+2026-12-03 14:33:31,044 | INFO | Extracting identifier from query
+2026-12-03 14:33:31,045 | INFO | Detected NSE identifier
+2026-12-03 14:33:31,045 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27577' | Size=10
+2026-12-03 14:33:31,046 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27577' | TotalHits=6 | Retrieved=3 results
+2026-12-03 14:33:31,046 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=0 | Score=1.0000 | Title='NSE circular 0' | Identifier='cml27577'
+2026-12-03 14:33:31,047 | INFO | [Elasticsearch] Exact lookup | Rank=2 | ID=1 | Score=1.0000 | Title='NSE circular 1' | Identifier='NSE / CML / 27577'
+2026-12-03 14:33:31,047 | INFO | [Elasticsearch] Exact lookup | Rank=3 | ID=2 | Score=1.0000 | Title='NSE circular 2' | Identifier='N/A'
+2026-12-03 14:33:31,048 | INFO | Search Query : NSE/CML/27577
+2026-12-03 14:33:31,048 | INFO | Extracting identifier from query
+2026-12-03 14:33:31,049 | INFO | Detected NSE identifier
+2026-12-03 14:33:31,049 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE/CML/27577' | Normalized='NSE/CML/27577' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 14:33:31,049 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27577' | Size=10
+2026-12-03 14:33:31,050 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27577' | TotalHits=1 | Retrieved=1 results
+2026-12-03 14:33:31,050 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=2 | Score=1.0000 | Title='NSE circular 2' | Identifier='N/A'
+2026-12-03 14:33:31,051 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 14:33:31,051 | INFO | Embedding Time : 0.0 sec
+2026-12-03 14:33:31,052 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 14:33:31,052 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 14:33:31,053 | INFO | Semantic Results Found : 0
+2026-12-03 14:33:31,053 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 14:33:31,054 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 14:33:31,054 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 14:33:31,054 | INFO | [Identifier Router] Merging exact match | Title='NSE circular 2' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 14:33:31,055 | INFO | [Identifier Router] Merging exact match | Title='NSE circular 2' | Authority 'NSE' in ['NSE'], including
+2026-12-03 14:33:31,055 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 14:33:31,056 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 14:33:31,056 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 14:33:31,057 | INFO | [Elasticsearch] Exact lookup | Index='sat_order' | Field='circular_no' | Identifier='SEBI-0021/2026' | Size=10
+2026-12-03 14:33:31,057 | INFO | [Elasticsearch] Exact lookup | Index='sat_order' | Identifier='SEBI-0021/2026' | TotalHits=0 | Retrieved=0 results
+2026-12-03 15:03:50,166 | INFO | Search Query : CML27577
+2026-12-03 15:03:50,167 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,167 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,168 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='CML27577' | Normalized='CML27577' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,168 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='CML27577' | Size=10
+2026-12-03 15:03:50,169 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='CML27577' | TotalHits=1 | Retrieved=1 results
+2026-12-03 15:03:50,170 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=CML27577 | Score=15.0000 | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Identifier='CML27577'
+2026-12-03 15:03:50,170 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:03:50,170 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,171 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,171 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,172 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,172 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:03:50,173 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,174 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:03:50,175 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 15:03:50,176 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Authority 'NSE' in ['NSE'], including
+2026-12-03 15:03:50,177 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:03:50,178 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:03:50,178 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,184 | INFO | Search Query : NSE/CML/27577
+2026-12-03 15:03:50,184 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,185 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,186 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE/CML/27577' | Normalized='NSE/CML/27577' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,186 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27577' | Size=10
+2026-12-03 15:03:50,187 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27577' | TotalHits=1 | Retrieved=1 results
+2026-12-03 15:03:50,188 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=CML27577 | Score=15.0000 | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Identifier='CML27577'
+2026-12-03 15:03:50,188 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:03:50,189 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,190 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,190 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,191 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,192 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:03:50,192 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,193 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:03:50,194 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 15:03:50,194 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Authority 'NSE' in ['NSE'], including
+2026-12-03 15:03:50,194 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:03:50,195 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:03:50,195 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,200 | INFO | Search Query :   NSE / CML / 27577  
+2026-12-03 15:03:50,201 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,201 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,202 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE / CML / 27577' | Normalized='NSE/CML/27577' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,202 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27577' | Size=10
+2026-12-03 15:03:50,203 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27577' | TotalHits=1 | Retrieved=1 results
+2026-12-03 15:03:50,203 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=CML27577 | Score=15.0000 | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Identifier='CML27577'
+2026-12-03 15:03:50,204 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:03:50,204 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,204 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,205 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,205 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,205 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:03:50,206 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,206 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:03:50,207 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 15:03:50,207 | INFO | [Identifier Router] Merging exact match | Title='Suspension of trading in units on account of redemption - SBI Funds Management Private Limited' | Authority 'NSE' in ['NSE'], including
+2026-12-03 15:03:50,208 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:03:50,208 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:03:50,208 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,211 | INFO | Search Query : CML27257
+2026-12-03 15:03:50,211 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,212 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,212 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='CML27257' | Normalized='CML27257' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,212 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='CML27257' | Size=10
+2026-12-03 15:03:50,213 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='CML27257' | TotalHits=1 | Retrieved=1 results
+2026-12-03 15:03:50,213 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=CML27257 | Score=15.0000 | Title='Other NSE circular' | Identifier='CML27257'
+2026-12-03 15:03:50,214 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:03:50,214 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,215 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,215 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,215 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,216 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:03:50,216 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,217 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:03:50,217 | INFO | [Identifier Router] Merging exact match | Title='Other NSE circular' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 15:03:50,218 | INFO | [Identifier Router] Merging exact match | Title='Other NSE circular' | Authority 'NSE' in ['NSE'], including
+2026-12-03 15:03:50,218 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:03:50,219 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:03:50,219 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,221 | INFO | Search Query : NSE/CML/27257
+2026-12-03 15:03:50,222 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,222 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,223 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE/CML/27257' | Normalized='NSE/CML/27257' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,223 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27257' | Size=10
+2026-12-03 15:03:50,224 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27257' | TotalHits=1 | Retrieved=1 results
+2026-12-03 15:03:50,224 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=CML27257 | Score=15.0000 | Title='Other NSE circular' | Identifier='CML27257'
+2026-12-03 15:03:50,225 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:03:50,225 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,226 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,226 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,226 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,227 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:03:50,227 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,229 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:03:50,230 | INFO | [Identifier Router] Merging exact match | Title='Other NSE circular' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 15:03:50,230 | INFO | [Identifier Router] Merging exact match | Title='Other NSE circular' | Authority 'NSE' in ['NSE'], including
+2026-12-03 15:03:50,231 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:03:50,231 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:03:50,232 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,237 | INFO | Search Query :   NSE / CML / 27257  
+2026-12-03 15:03:50,238 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,239 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,239 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE / CML / 27257' | Normalized='NSE/CML/27257' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,240 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/27257' | Size=10
+2026-12-03 15:03:50,241 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/27257' | TotalHits=1 | Retrieved=1 results
+2026-12-03 15:03:50,241 | INFO | [Elasticsearch] Exact lookup | Rank=1 | ID=CML27257 | Score=15.0000 | Title='Other NSE circular' | Identifier='CML27257'
+2026-12-03 15:03:50,242 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:03:50,243 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,243 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,244 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,244 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,245 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:03:50,246 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,246 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:03:50,247 | INFO | [Identifier Router] Merging exact match | Title='Other NSE circular' | Authority='NSE' | Authorities=['NSE']
+2026-12-03 15:03:50,247 | INFO | [Identifier Router] Merging exact match | Title='Other NSE circular' | Authority 'NSE' in ['NSE'], including
+2026-12-03 15:03:50,248 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:03:50,248 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:03:50,249 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,251 | INFO | Search Query : NSE/CML/9999999
+2026-12-03 15:03:50,252 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,252 | INFO | Detected NSE identifier
+2026-12-03 15:03:50,253 | INFO | [Identifier Router] Type=NSE_CIRCULAR | Raw='NSE/CML/9999999' | Normalized='NSE/CML/9999999' | Index=enf_nse_circulars | Field=circular_no
+2026-12-03 15:03:50,253 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Field='circular_no' | Identifier='NSE/CML/9999999' | Size=10
+2026-12-03 15:03:50,254 | INFO | [Elasticsearch] Exact lookup | Index='enf_nse_circulars' | Identifier='NSE/CML/9999999' | TotalHits=0 | Retrieved=0 results
+2026-12-03 15:03:50,255 | INFO | [Identifier Router] Exact lookup returned 0 result(s)
+2026-12-03 15:03:50,256 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:03:50,256 | INFO | [Qdrant] Authority filter applied: ['NSE']
+2026-12-03 15:03:50,257 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:03:50,257 | INFO | Semantic Results Found : 0
+2026-12-03 15:03:50,258 | INFO | [Identifier Router] No verified NSE circular for identifier-only query
+2026-12-03 15:03:50,258 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:03:50,259 | INFO | [Identifier Router] Search complete | TotalResults=0 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-03 15:03:50,260 | INFO | Extracting identifier from query
+2026-12-03 15:03:50,261 | INFO | Detected SAT appeal number
+2026-12-03 15:41:41,325 | INFO | Search Query : SEBI-0092/2026
+2026-12-03 15:41:41,326 | INFO | Extracting identifier from query
+2026-12-03 15:41:41,326 | INFO | Detected SAT appeal number
+2026-12-03 15:41:41,327 | INFO | [Identifier Router] Type=SAT_APPEAL | Raw='SEBI-0092/2026' | Normalized='SEBI-0092/2026' | Index=sat_order | Field=circular_no
+2026-12-03 15:41:41,327 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:41:41,328 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:41:41,328 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 15:41:41,329 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 15:41:41,329 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:41:41,330 | INFO | Semantic Results Found : 0
+2026-12-03 15:41:41,331 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:41:41,331 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:41:41,332 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:41:41,333 | INFO | [Identifier Router] Merging exact match | Title='SAT Order - SEBI - 0092/2026' | Authority='SAT' | Authorities=['SAT']
+2026-12-03 15:41:41,333 | INFO | [Identifier Router] Merging exact match | Title='SAT Order - SEBI - 0092/2026' | Authority 'SAT' in ['SAT'], including
+2026-12-03 15:41:41,334 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:41:41,335 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:41:41,335 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:41:41,338 | INFO | Search Query : sample query
+2026-12-03 15:41:41,339 | INFO | Extracting identifier from query
+2026-12-03 15:41:41,339 | INFO | No identifier detected, using hybrid search
+2026-12-03 15:41:41,340 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 15:41:41,361 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:41:41,361 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 15:41:41,362 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 15:41:41,363 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:41:41,363 | INFO | Semantic Results Found : 0
+2026-12-03 15:41:41,363 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-03 15:41:41,363 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 15:41:41,364 | INFO | Keyword Results Found : 1
+2026-12-03 15:41:41,364 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:41:41,364 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.03sec
+2026-12-03 15:41:41,369 | INFO | Search Query : sample query
+2026-12-03 15:41:41,370 | INFO | Extracting identifier from query
+2026-12-03 15:41:41,371 | INFO | No identifier detected, using hybrid search
+2026-12-03 15:41:41,371 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 15:41:41,372 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:41:41,373 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 15:41:41,373 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 15:41:41,373 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:41:41,374 | INFO | Semantic Results Found : 1
+2026-12-03 15:41:41,374 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-03 15:41:41,375 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 15:41:41,375 | INFO | Keyword Results Found : 0
+2026-12-03 15:41:41,375 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:41:41,376 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-03 15:41:41,378 | INFO | Search Query : SEBI-0092/2026
+2026-12-03 15:41:41,379 | INFO | Extracting identifier from query
+2026-12-03 15:41:41,379 | INFO | Detected SAT appeal number
+2026-12-03 15:41:41,380 | INFO | [Identifier Router] Type=SAT_APPEAL | Raw='SEBI-0092/2026' | Normalized='SEBI-0092/2026' | Index=sat_order | Field=circular_no
+2026-12-03 15:41:41,380 | INFO | [Identifier Router] Exact lookup returned 1 result(s)
+2026-12-03 15:41:41,380 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:41:41,381 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 15:41:41,381 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 15:41:41,382 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:41:41,382 | INFO | Semantic Results Found : 0
+2026-12-03 15:41:41,383 | INFO | [Identifier Router] Skipping hybrid search - exact match found
+2026-12-03 15:41:41,383 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:41:41,384 | INFO | [Identifier Router] Merging exact match results into final output
+2026-12-03 15:41:41,384 | INFO | [Identifier Router] Merging exact match | Title='SAT Order - SEBI - 0092/2006' | Authority='SAT' | Authorities=['SAT']
+2026-12-03 15:41:41,385 | INFO | [Identifier Router] Merging exact match | Title='SAT Order - SEBI - 0092/2006' | Authority 'SAT' in ['SAT'], including
+2026-12-03 15:41:41,386 | INFO | [Identifier Router] Added 1 exact match result(s)
+2026-12-03 15:41:41,386 | INFO | [Reranking] 1 exact match(es) prioritized at rank 1
+2026-12-03 15:41:41,386 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=1 | ExecutionTime=0.01sec
+2026-12-03 15:41:41,389 | INFO | Search Query : sample query
+2026-12-03 15:41:41,389 | INFO | Extracting identifier from query
+2026-12-03 15:41:41,390 | INFO | No identifier detected, using hybrid search
+2026-12-03 15:41:41,390 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 15:41:41,390 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:41:41,391 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 15:41:41,392 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 15:41:41,393 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:41:41,393 | INFO | Semantic Results Found : 0
+2026-12-03 15:41:41,394 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-03 15:41:41,394 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 15:41:41,395 | INFO | Keyword Results Found : 1
+2026-12-03 15:41:41,397 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:41:41,398 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-03 15:41:41,404 | INFO | Search Query : sample query
+2026-12-03 15:41:41,405 | INFO | Extracting identifier from query
+2026-12-03 15:41:41,405 | INFO | No identifier detected, using hybrid search
+2026-12-03 15:41:41,406 | INFO | [Identifier Router] No exact match found, falling back to hybrid search
+2026-12-03 15:41:41,407 | INFO | Embedding Time : 0.0 sec
+2026-12-03 15:41:41,408 | INFO | [Qdrant] Authority filter applied: ['SAT']
+2026-12-03 15:41:41,409 | INFO | [Qdrant] SAT search completed with authority filter
+2026-12-03 15:41:41,410 | INFO | Semantic Search Time : 0.0 sec
+2026-12-03 15:41:41,411 | INFO | Semantic Results Found : 1
+2026-12-03 15:41:41,411 | INFO | [Elasticsearch] Authority-based index filter: sat_order
+2026-12-03 15:41:41,412 | INFO | Elastic Search Time : 0.0 sec
+2026-12-03 15:41:41,415 | INFO | Keyword Results Found : 0
+2026-12-03 15:41:41,415 | INFO | [Identifier Router] Hybrid search completed in 0.0 sec
+2026-12-03 15:41:41,416 | INFO | [Identifier Router] Search complete | TotalResults=1 | ExactMatches=0 | ExecutionTime=0.01sec
+2026-12-11 17:05:13,233 | INFO | Downloading 'https://nsearchives.nseindia.in/content/circulars/CMPT77916.pdf' with timeout=60s, retries=5
+2026-12-11 17:05:13,234 | INFO | Downloaded /var/folders/p5/szhrq7gs7qd18q6h60lb63_40000gn/T/tmpswrlq5rk/CMPT77916.pdf (8 bytes)
+2026-12-11 17:18:09,471 | INFO | RegTechNSECrawler: POST https://reg.nseindia.com/api/enforcement_crawler/nse/circulars  range=29-10-2026->11-12-2026
+2026-12-11 17:18:09,472 | ERROR | RegTechNSECrawler: request failed — 403 Client Error: None for url: None
+2026-12-11 17:18:09,472 | INFO | RegTechNSECrawler: POST https://reg.nseindia.com/api/enforcement_crawler/nse/circulars  range=29-10-2026->11-12-2026
+2026-12-11 17:18:09,473 | ERROR | RegTechNSECrawler: JSON decode error — Expecting value: line 1 column 1 (char 0)
+2026-12-11 17:18:09,473 | INFO | RegTechNSECrawler: POST https://reg.nseindia.com/api/enforcement_crawler/nse/circulars  range=29-10-2026->11-12-2026
+2026-12-11 17:18:09,474 | INFO | RegTechNSECrawler: POST https://reg.nseindia.com/api/enforcement_crawler/nse/circulars  range=29-10-2026->11-12-2026
+2026-12-11 17:18:09,474 | INFO | RegTechNSECrawler: received 0 raw records
+2026-12-11 17:18:09,475 | INFO | RegTechNSECrawler: 0 usable records (filtered from 0 raw)
+2026-12-11 17:18:09,475 | INFO | NSE crawler returned 0 canonical records
+2026-12-11 17:18:09,476 | INFO | NSE metadata upsert — ok=0, errors=0
+2026-12-11 17:18:09,476 | INFO | NSE tracker updated
+2026-12-11 17:18:09,477 | INFO | NSE total documents processed: 0

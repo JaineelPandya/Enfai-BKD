@@ -1,0 +1,210 @@
+from app.db.oracle_connection import OracleConnection
+from datetime import datetime
+
+
+class CircularRepository:
+    """CRUD for CIRCULAR_MASTER — shared by both NSE and BSE ingestion."""
+
+    @staticmethod
+    def exists(document_url: str) -> bool:
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute(
+                "SELECT COUNT(*) FROM CIRCULAR_MASTER WHERE DOCUMENT_URL = :1",
+                [document_url],
+            )
+            return cursor.fetchone()[0] > 0
+        finally:
+            # BUG FIX: previously `cursor = conn.cursor()` and its use lived
+            # entirely inside `try`, so if conn.cursor() itself raised, the
+            # `finally` block referenced an undefined `cursor` and masked the
+            # real error with a NameError. Guard on `is not None` everywhere.
+            if cursor is not None:
+                cursor.close()
+            conn.close()
+
+
+    @staticmethod
+    def _parse_date(date_str):
+        if not date_str:
+            return None
+        date_str = str(date_str).strip()
+        # Clean up timezone or time parts if present
+        if "T" in date_str:
+            date_str = date_str.split("T")[0]
+        elif " " in date_str:
+            date_str = date_str.split(" ")[0]
+            
+        for fmt in ("%Y-%m-%d", "%Y%m%d", "%d-%b-%Y", "%d-%m-%Y", "%d/%m/%Y", "%Y-%m-%d %H:%M:%S"):
+            try:
+                return datetime.strptime(date_str, fmt).date()
+            except ValueError:
+                continue
+        return None
+
+    @staticmethod
+    def save(data: dict):
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute(
+                """
+                INSERT INTO CIRCULAR_MASTER
+                (
+                    SOURCE_NAME, TITLE, DOCUMENT_URL, FILE_TYPE, PUBLISHED_DATE,
+                    CONTENT, STATUS, LAST_UPDATED, CIRCULAR_NO, DEPARTMENT,
+                    CATEGORY, FILE_SIZE, FILE_NAME, OBJECT_PATH,
+                    ES_DOCUMENT_ID, QDRANT_POINT_ID,
+                    DOCUMENT_SUMMARY, VIOLATION_TYPE, KEYWORDS,
+                    NAMED_ENTITIES, AUTHORITY
+                )
+                VALUES
+                (
+                    :1, :2, :3, :4, :5,
+                    :6, :7, SYSTIMESTAMP, :8, :9,
+                    :10, :11, :12, :13,
+                    :14, :15,
+                    :16, :17, :18,
+                    :19, :20
+                )
+                """,
+                (
+                    data.get("source_name"),
+                    data.get("title"),
+                    data.get("document_url"),
+                    data.get("file_type"),
+                    CircularRepository._parse_date(data.get("published_date")),
+                    data.get("content"),
+                    "ACTIVE",
+                    data.get("circular_no"),
+                    data.get("department"),
+                    data.get("category"),
+                    CircularRepository._to_int(data.get("file_size")),
+                    data.get("file_name"),
+                    data.get("object_path"),
+                    data.get("es_document_id"),
+                    data.get("qdrant_point_id"),
+                    data.get("document_summary"),
+                    data.get("violation_type"),
+                    data.get("keywords"),
+                    data.get("named_entities"),
+                    data.get("authority"),
+                ),
+            )
+            conn.commit()
+            print("Oracle Insert Successful")
+        except Exception as e:
+            conn.rollback()
+            print(f"Oracle Insert Error : {str(e)}")
+            raise
+        finally:
+            if cursor is not None:
+                cursor.close()
+            conn.close()
+
+    @staticmethod
+    def _to_int(value):
+        """FILE_SIZE is a NUMBER column — bind an int, not a str, so the
+        driver doesn't have to guess the conversion."""
+        try:
+            return int(value) if value not in (None, "") else None
+        except (TypeError, ValueError):
+            return None
+
+    @staticmethod
+    def get_by_document_url(document_url):
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute(
+                "SELECT * FROM CIRCULAR_MASTER WHERE DOCUMENT_URL = :1",
+                [document_url],
+            )
+            return cursor.fetchone()
+        finally:
+            if cursor is not None:
+                cursor.close()
+            conn.close()
+
+    @staticmethod
+    def get_total_count():
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute("SELECT COUNT(*) FROM CIRCULAR_MASTER")
+            return cursor.fetchone()[0]
+        finally:
+            if cursor is not None:
+                cursor.close()
+            conn.close()
+
+    @staticmethod
+    def update_object_path(document_url, object_path):
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute(
+                "UPDATE CIRCULAR_MASTER SET OBJECT_PATH = :1 WHERE DOCUMENT_URL = :2",
+                (object_path, document_url),
+            )
+            conn.commit()
+        finally:
+            if cursor is not None:
+                cursor.close()
+            conn.close()
+
+    @staticmethod
+    def update_summary(document_url: str, data: dict):
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute(
+                """
+                UPDATE CIRCULAR_MASTER
+                SET DOCUMENT_SUMMARY = :1,
+                    VIOLATION_TYPE = :2,
+                    KEYWORDS = :3,
+                    NAMED_ENTITIES = :4,
+                    LAST_UPDATED = SYSTIMESTAMP
+                WHERE DOCUMENT_URL = :5
+                """,
+                (
+                    data.get("document_summary"),
+                    data.get("violation_type"),
+                    data.get("keywords"),
+                    data.get("named_entities"),
+                    document_url
+                )
+            )
+            conn.commit()
+        finally:
+            if cursor is not None:
+                cursor.close()
+            conn.close()
+
+    @staticmethod
+    def update_index_ids(document_url, es_document_id, qdrant_point_id):
+        conn = OracleConnection.get_connection()
+        cursor = None
+        try:
+            cursor = conn.cursor()
+            cursor.execute(
+                """
+                UPDATE CIRCULAR_MASTER
+                SET ES_DOCUMENT_ID = :1, QDRANT_POINT_ID = :2
+                WHERE DOCUMENT_URL = :3
+                """,
+                (es_document_id, qdrant_point_id, document_url),
+            )
+            conn.commit()
+        finally:
+            if cursor is not None:
+                cursor.close()
+            conn.close()
